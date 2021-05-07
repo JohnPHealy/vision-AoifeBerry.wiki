@@ -27,3 +27,6 @@ After I had everything working, I began adding in materials, textures and sounds
 
 This project was really fun and it gave me a lot of chances to learn more about what goes into a game. On my next project I would really like to focus some more on time management. There was a lot of stuff that i wanted to add that I ended up not having time to do. Like a treasure and score system.
 
+A link to the Built version on Itch.io.
+
+[VisionThemeGame](https://effberry.itch.io/visiontheme)
